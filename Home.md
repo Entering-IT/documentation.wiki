@@ -1,1 +1,1 @@
-Welcome to the documentation wiki!
+Добро пожаловать в вики репозитория!
